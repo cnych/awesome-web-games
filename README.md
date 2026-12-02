@@ -43,6 +43,11 @@ Here are some of the awesome web games featured in this repo:
 - **Description:** Enter the thrilling world of Draw Defense, an innovative castle defense game that puts your strategic skills to the ultimate test. Armed with just your mouse and quick thinking, you'll create defensive lines that crash down upon waves of approaching enemies. This unique mechanic transforms simple drawing into a powerful weapon against the invading forces.
 - **Link:** [Play Now](https://www.joygames.io/game/draw-defense)
 
+### 6. [CheckersClub](https://checkersclub.com/)
+- **Genre:** Board game / Strategy
+- **Description:** Play checkers in the browser through online games, computer opponents, and puzzles, with American, Spanish, Brazilian, and international 10x10 draughts variants.
+- **Link:** [Play Now](https://checkersclub.com/)
+
 ## Contributing
 
 Contributions to this repository are welcome! Here’s how you can help:
