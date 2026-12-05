@@ -43,6 +43,11 @@ Here are some of the awesome web games featured in this repo:
 - **Description:** Enter the thrilling world of Draw Defense, an innovative castle defense game that puts your strategic skills to the ultimate test. Armed with just your mouse and quick thinking, you'll create defensive lines that crash down upon waves of approaching enemies. This unique mechanic transforms simple drawing into a powerful weapon against the invading forces.
 - **Link:** [Play Now](https://www.joygames.io/game/draw-defense)
 
+### 6. [Dehemoon: Real-Time 2.5D Medieval Strategy MMO](https://dehemoon.org)
+- **Genre:** Strategy / MMO
+- **Description:** Dehemoon is a free-to-play, ad-free real-time 2.5D medieval strategy MMO (inspired by Travian & Age of Empires) with 10,000+ players across 20 languages. Build your empire, command 70+ land, siege, naval, and air units, form alliances, and battle on a persistent 24/7 World Map directly in your browser with zero downloads.
+- **Link:** [Play Now](https://dehemoon.org)
+
 ## Contributing
 
 Contributions to this repository are welcome! Here’s how you can help:
