@@ -43,6 +43,11 @@ Here are some of the awesome web games featured in this repo:
 - **Description:** Enter the thrilling world of Draw Defense, an innovative castle defense game that puts your strategic skills to the ultimate test. Armed with just your mouse and quick thinking, you'll create defensive lines that crash down upon waves of approaching enemies. This unique mechanic transforms simple drawing into a powerful weapon against the invading forces.
 - **Link:** [Play Now](https://www.joygames.io/game/draw-defense)
 
+### 6. [WordJump](https://wordjump.fun/)
+- **Genre:** Puzzle
+- **Description:** WordJump is a free daily word ladder game. Change one letter at a time to climb from the start word to the target word, with a new ladder every day, unlimited practice, a word ladder solver and printable worksheets. It runs in the browser with no download and no account.
+- **Link:** [Play Now](https://wordjump.fun/)
+
 ## Contributing
 
 Contributions to this repository are welcome! Here’s how you can help:
